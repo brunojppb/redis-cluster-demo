@@ -12,8 +12,8 @@ dependencies:
     specifier: 5.3.0
     version: 5.3.0
   express-handlebars:
-    specifier: 10.0.1
-    version: 10.0.1
+    specifier: 10.0.2
+    version: 10.0.2
   ioredis:
     specifier: 6.2.0
     version: 6.2.0
@@ -29,8 +29,8 @@ packages:
     resolution: {integrity: sha512-fyu7ZM5RvtsYZ3pz4DFlPqSGB3aoVD9ir0vL6/TLtRo8EMuC7f0Z+qGBskDkUL/gJs5fzelxityZAfNNUCrVrQ==}
     dev: false
 
-  /@isaacs/nonrecursive-glob-match@1.1.0:
-    resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
+  /@isaacs/nonrecursive-glob-match@1.1.11:
+    resolution: {integrity: sha512-sOusAQgGncjOTVw+B4F9fZOiyW4Azu+iMCg7zGOSCCUE6G3NgYL7FITkl2vb1sKbSTbZq+7vbd9OYqcGi4ls2g==}
     dev: false
 
   /accepts@2.0.0:
@@ -75,19 +75,19 @@ packages:
       - supports-color
     dev: false
 
-  /brace-expansion@5.0.12:
-    resolution: {integrity: sha512-YovQ3rzhaLMIrDjNDMkNS01tea93qhEhG5xy8f6+R0l+dw3Ki+5sCoIoI942iuLZTHWogWktgwVDhU09iNEimQ==}
-    engines: {node: 20 || >=22}
-    dependencies:
-      balanced-match: 4.0.3
-    dev: false
-
   /brace-expansion@5.0.2:
     resolution: {integrity: sha512-Pdk8c9poy+YhOgVWw1JNN22/HcivgKWwpxKq04M/jTmHyCZn12WPJebZxdjSa5TmBqISrUSgNYU3eRORljfCCw==}
     engines: {node: 20 || >=22}
     dependencies:
       balanced-match: 4.0.3
     dev: true
+
+  /brace-expansion@5.1.6:
+    resolution: {integrity: sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==}
+    engines: {node: 20 || >=22}
+    dependencies:
+      balanced-match: 4.0.3
+    dev: false
 
   /braces@3.0.3:
     resolution: {integrity: sha512-yQbXgO/OSZVD2IsiLlro+7Hf6Q18EJrKSEsdoMzKePKXct3gvD8oLcOQdIzGupr5Fj+EDe8gO/lxc1BzfMpxvA==}
@@ -224,11 +224,11 @@ packages:
     engines: {node: '>= 0.6'}
     dev: false
 
-  /express-handlebars@10.0.1:
-    resolution: {integrity: sha512-7v/Qqi1i1Lp18D9olsT6XIdGhDpPK8bUckLQ9WV9R/E17PA4dUJ9f0cb5n9dn+Wi0JWkkYRZpd4ow9rBxmOm3g==}
-    engines: {node: '>=26.14.0'}
+  /express-handlebars@10.0.2:
+    resolution: {integrity: sha512-pWAv3g2zVyppLHxKZnq2d8RfFl6HydALPQGhjiCbKbi824B2ltWZB560DtjtjfpK7AL7DCeiDToXxzCnknilEg==}
+    engines: {node: '>=26.15.1'}
     dependencies:
-      glob: 15.0.2
+      glob: 15.0.12
       graceful-fs: 4.2.12
       handlebars: 4.7.10
     dev: false
@@ -343,12 +343,12 @@ packages:
       is-glob: 4.0.3
     dev: true
 
-  /glob@15.0.2:
-    resolution: {integrity: sha512-/1BMdVXr0J+N1dQKcx8Nj7gHaJxXNAGwlqzrXigELQiILxcVpA40s7UhFB42DBafzHnqOZTPJ955/Gf308xKjA==}
+  /glob@15.0.12:
+    resolution: {integrity: sha512-Ahx4V6mD0SUirAdkdd/PyxUIsoO0GOJH2gdqqkd6/X/6dGVay2G64j9V3hcFMRFEhCPLdXE3UXjV6dmDaWfi6w==}
     engines: {node: 20 || >=22}
     dependencies:
-      minimatch: 11.0.10
-      path-scurry: 4.1.0
+      minimatch: 11.0.23
+      path-scurry: 4.1.5
     dev: false
 
   /gopd@1.2.0:
@@ -495,12 +495,12 @@ packages:
       brace-expansion: 5.0.2
     dev: true
 
-  /minimatch@11.0.10:
-    resolution: {integrity: sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==}
+  /minimatch@11.0.23:
+    resolution: {integrity: sha512-WHiydKyU5ZyO/Oyu3Cvgzx/P6Gxh8B7Gef9f+AprkOKVyFkCFuxPxvf1zCG1RUiQ1XkKINqazRCtpQSWgAm4Hw==}
     engines: {node: 20 || >=22}
     dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.0
-      brace-expansion: 5.0.12
+      '@isaacs/nonrecursive-glob-match': 1.1.11
+      brace-expansion: 5.1.6
     dev: false
 
   /minimist@1.2.8:
@@ -564,8 +564,8 @@ packages:
     engines: {node: '>= 0.8'}
     dev: false
 
-  /path-scurry@4.1.0:
-    resolution: {integrity: sha512-V/lmmLwmIUkQzwMR7vAvmTfFH6Pq3QLJryRRO7QSEH5ZpjxpWXA5hGVH1fVnUaT8q8qb1J08NGaaTu501JLRnA==}
+  /path-scurry@4.1.5:
+    resolution: {integrity: sha512-yVN2n74Tx+DidAeKDI3u4qjpzNdlbCKQOYZD9pXJ1AD2FiT/ND3t6Mgvh+bMob/wmJMvY3W2dxHHA39EYmx0NA==}
     engines: {node: 20 || >=22}
     dev: false
 
